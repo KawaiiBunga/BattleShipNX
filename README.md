@@ -123,6 +123,9 @@ This project is **not affiliated with, endorsed by, or authorized by JRickey** (
 
 This project is **not affiliated with, endorsed by, or authorized by Harbour Masters** either. It uses libultraship and Torch as upstream dependencies via personal forks, but it is an independent fan effort. Issues, bugs, and support questions about this port should not be directed to the Harbour Masters team.
 
-## Like what I do?
-I love what I do and want to keep sharing it with the world. You can directly support me and my projects here: https://ko-fi.com/kawaiibunga
+## Support My Work
+
+If you find my projects useful, consider supporting me on Ko-fi! Your support helps me continue creating and maintaining cool and useful things.
+
+[![Support me on Ko-fi](https://cdn.prod.website-files.com/5c14e387dab576fe667689cf/670f5a02fcf48af59c591185_support_me_on_kofi_dark.avif)](https://ko-fi.com/kawaiibunga)
 
